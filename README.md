@@ -12,7 +12,7 @@
 * **100% Private & Local:** All data stays on your device in a local database with full CSV export/import backup.
 
 ## Screenshots
-![Trend View](1.jpg) ![Data Entry](2.jpg) ![Instant Result](3.jpg)
+![Trend View](1.png) ![Data Entry](2.png) ![Instant Result](3.png)
 
 ---
 
